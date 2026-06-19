@@ -1,0 +1,4 @@
+Ninh Binh,2024-11-02,180,Carreteras verdes
+Bac Son,2024-11-07,120,Campos de agricultura.
+Ladak,2025-07-20,160,Cañones y paso de carretera precioso
+Varanasi,2025-07-15,200,Diferente a todo.
